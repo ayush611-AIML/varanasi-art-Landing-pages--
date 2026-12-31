@@ -1,0 +1,428 @@
+{
+    "rewrites": [
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-brocades.theartkommune.in"
+                }
+            ],
+            "destination": "/01-banaras-brocades/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-brocades.theartkommune.in"
+                }
+            ],
+            "destination": "/01-banaras-brocades/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "glass-beads.theartkommune.in"
+                }
+            ],
+            "destination": "/02-glass-beads/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "glass-beads.theartkommune.in"
+                }
+            ],
+            "destination": "/02-glass-beads/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "gulabi-meenakari.theartkommune.in"
+                }
+            ],
+            "destination": "/03-gulabi-meenakari/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "gulabi-meenakari.theartkommune.in"
+                }
+            ],
+            "destination": "/03-gulabi-meenakari/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "metal-repousse.theartkommune.in"
+                }
+            ],
+            "destination": "/04-metal-repousse/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "metal-repousse.theartkommune.in"
+                }
+            ],
+            "destination": "/04-metal-repousse/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "wooden-toys.theartkommune.in"
+                }
+            ],
+            "destination": "/05-wooden-toys/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "wooden-toys.theartkommune.in"
+                }
+            ],
+            "destination": "/05-wooden-toys/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "soft-stone-jali.theartkommune.in"
+                }
+            ],
+            "destination": "/06-soft-stone-jali/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "soft-stone-jali.theartkommune.in"
+                }
+            ],
+            "destination": "/06-soft-stone-jali/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "zardozi.theartkommune.in"
+                }
+            ],
+            "destination": "/07-zardozi/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "zardozi.theartkommune.in"
+                }
+            ],
+            "destination": "/07-zardozi/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "wood-carving.theartkommune.in"
+                }
+            ],
+            "destination": "/08-wood-carving/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "wood-carving.theartkommune.in"
+                }
+            ],
+            "destination": "/08-wood-carving/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "hand-block-print.theartkommune.in"
+                }
+            ],
+            "destination": "/09-hand-block-print/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "hand-block-print.theartkommune.in"
+                }
+            ],
+            "destination": "/09-hand-block-print/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "langda-aam.theartkommune.in"
+                }
+            ],
+            "destination": "/10-langda-aam/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "langda-aam.theartkommune.in"
+                }
+            ],
+            "destination": "/10-langda-aam/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "ramnagar-bhanta.theartkommune.in"
+                }
+            ],
+            "destination": "/11-ramnagar-bhanta/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "ramnagar-bhanta.theartkommune.in"
+                }
+            ],
+            "destination": "/11-ramnagar-bhanta/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-pan.theartkommune.in"
+                }
+            ],
+            "destination": "/12-banaras-pan/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-pan.theartkommune.in"
+                }
+            ],
+            "destination": "/12-banaras-pan/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-tabla.theartkommune.in"
+                }
+            ],
+            "destination": "/13-banaras-tabla/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-tabla.theartkommune.in"
+                }
+            ],
+            "destination": "/13-banaras-tabla/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "lal-bharwamirch.theartkommune.in"
+                }
+            ],
+            "destination": "/14-lal-bharwamirch/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "lal-bharwamirch.theartkommune.in"
+                }
+            ],
+            "destination": "/14-lal-bharwamirch/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "chiraigaon-karonda.theartkommune.in"
+                }
+            ],
+            "destination": "/15-chiraigaon-karonda/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "chiraigaon-karonda.theartkommune.in"
+                }
+            ],
+            "destination": "/15-chiraigaon-karonda/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "lal-peda.theartkommune.in"
+                }
+            ],
+            "destination": "/16-lal-peda/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "lal-peda.theartkommune.in"
+                }
+            ],
+            "destination": "/16-lal-peda/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "metal-casting.theartkommune.in"
+                }
+            ],
+            "destination": "/17-metal-casting/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "metal-casting.theartkommune.in"
+                }
+            ],
+            "destination": "/17-metal-casting/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-shehnai.theartkommune.in"
+                }
+            ],
+            "destination": "/18-banaras-shehnai/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-shehnai.theartkommune.in"
+                }
+            ],
+            "destination": "/18-banaras-shehnai/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "tirangi-barfi.theartkommune.in"
+                }
+            ],
+            "destination": "/19-tirangi-barfi/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "tirangi-barfi.theartkommune.in"
+                }
+            ],
+            "destination": "/19-tirangi-barfi/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-thandai.theartkommune.in"
+                }
+            ],
+            "destination": "/20-banaras-thandai/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "banaras-thandai.theartkommune.in"
+                }
+            ],
+            "destination": "/20-banaras-thandai/:path+"
+        },
+        {
+            "source": "/",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "mural-painting.theartkommune.in"
+                }
+            ],
+            "destination": "/21-mural-painting/index.html"
+        },
+        {
+            "source": "/:path+",
+            "has": [
+                {
+                    "type": "host",
+                    "value": "mural-painting.theartkommune.in"
+                }
+            ],
+            "destination": "/21-mural-painting/:path+"
+        },
+        {
+            "source": "/",
+            "destination": "/directory.html"
+        }
+    ]
+}
